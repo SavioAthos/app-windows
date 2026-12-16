@@ -1,0 +1,4 @@
+# Gli installer vanno caricati nelle Release, non nel codice della repository
+*.exe
+*.msi
+*.zip
