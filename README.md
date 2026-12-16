@@ -2,7 +2,7 @@
 
 <p align="center">
 Programmi gratuiti per Windows 10 e Windows 11 (64-bit), creati da Savio Patruno™.<br>
-Scarica l'installer dalla sezione <a href="https://github.com/SavioAthos/app-windows/releases"><b>Release</b></a>.
+Scegli un'app e clicca <b>Scarica</b>.
 </p>
 
 ---
@@ -16,7 +16,7 @@ Scarica l'installer dalla sezione <a href="https://github.com/SavioAthos/app-win
 Invia e ricevi file tra il PC Windows e iPhone, iPad e Mac, senza cavi.
 Dall'iPhone basta inquadrare un codice QR: niente app da installare.
 
-[**Scarica LampoShare 1.0.1**](https://github.com/SavioAthos/app-windows/releases/tag/lamposhare-v1.0.1) · [Dettagli e anteprime](LampoShare/README.md)
+[**Scarica LampoShare 1.0.1**](https://github.com/SavioAthos/app-windows/raw/main/LampoShare/download/LampoShare-Setup-1.0.1.zip) · [Dettagli e anteprime](LampoShare/README.md)
 
 </td>
 </tr>
@@ -28,7 +28,7 @@ Dall'iPhone basta inquadrare un codice QR: niente app da installare.
 Lettore e centro di controllo audio con l'aspetto di un amplificatore a valvole:
 oscilloscopio, uscita bit-perfect WASAPI, equalizzatore a 10 bande e preset automatici.
 
-[**Scarica ValveDAC Studio 1.0.2**](https://github.com/SavioAthos/app-windows/releases/tag/valvedac-v1.0.2) · [Dettagli e anteprime](ValveDACStudio/README.md)
+[**Scarica ValveDAC Studio 1.0.2**](https://github.com/SavioAthos/app-windows/releases) · [Dettagli e anteprime](ValveDACStudio/README.md)
 
 </td>
 </tr>
@@ -38,7 +38,7 @@ oscilloscopio, uscita bit-perfect WASAPI, equalizzatore a 10 bande e preset auto
 
 ## Come installare
 
-1. Apri la pagina **Release** dell'app e scarica il file `Setup` dalla sezione *Assets*.
+1. Clicca il link **Scarica** dell'app: parte subito il download del file `Setup`.
 2. Se è un `.zip`, estrailo e avvia il file `.exe` contenuto.
 3. Windows potrebbe mostrare "Windows ha protetto il PC" (SmartScreen), perché le app
    non hanno ancora una firma digitale a pagamento: clicca **Ulteriori informazioni** e poi **Esegui comunque**.

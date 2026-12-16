@@ -3,7 +3,7 @@
 <p align="center">Invia e ricevi file tra il PC Windows e iPhone, iPad e Mac, senza cavi.</p>
 
 <p align="center">
-<a href="https://github.com/SavioAthos/app-windows/releases/tag/lamposhare-v1.0.1"><b>⬇ Scarica la versione 1.0.1</b></a>
+<a href="https://github.com/SavioAthos/app-windows/raw/main/LampoShare/download/LampoShare-Setup-1.0.1.zip"><b>⬇ Scarica la versione 1.0.1</b></a>
 </p>
 
 ## Anteprime

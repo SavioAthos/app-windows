@@ -3,7 +3,7 @@
 <p align="center">Lettore e centro di controllo audio per Windows, con l'aspetto di un amplificatore a valvole.</p>
 
 <p align="center">
-<a href="https://github.com/SavioAthos/app-windows/releases/tag/valvedac-v1.0.2"><b>⬇ Scarica la versione 1.0.2</b></a>
+<a href="https://github.com/SavioAthos/app-windows/releases"><b>⬇ Scarica la versione 1.0.2</b></a>
 </p>
 
 ## Anteprime

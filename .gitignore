@@ -1,4 +1,5 @@
-# Gli installer vanno caricati nelle Release, non nel codice della repository
+# Solo gli installer nelle cartelle download/ fanno parte della repository
 *.exe
 *.msi
 *.zip
+!*/download/*.zip
