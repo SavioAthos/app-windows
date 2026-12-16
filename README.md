@@ -1,11 +1,15 @@
-<h1 align="center">Le app Windows di Savio Patruno</h1>
+<h1 align="center">Le app di Savio Patruno</h1>
 
 <p align="center">
-Programmi gratuiti per Windows 10 e Windows 11 (64-bit), creati da Savio Patruno™.<br>
+Programmi gratuiti per Windows e macOS, creati da Savio Patruno™.<br>
 Scegli un'app e clicca <b>Scarica</b>.
 </p>
 
 ---
+
+## Windows
+
+Per Windows 10 e Windows 11 (64-bit).
 
 <table>
 <tr>
@@ -34,9 +38,28 @@ oscilloscopio, uscita bit-perfect WASAPI, equalizzatore a 10 bande e preset auto
 </tr>
 </table>
 
+## MacOS
+
+Per macOS 13 o successivo, Mac Intel e Apple Silicon.
+
+<table>
+<tr>
+<td width="140" align="center">🗜️</td>
+<td>
+
+### [Estrattore](MacOS/Estrattore/README.md) · versione 1.0.0
+Estrae ZIP, RAR, 7Z, TAR, ISO e gli altri archivi compressi, e ripara da solo gli archivi
+danneggiati con i file `.rev`, `.par2` e il recovery record. Interfaccia in vetro, temi e monitor di CPU, GPU e RAM.
+
+[Codice sorgente e istruzioni per compilare](MacOS/Estrattore/README.md)
+
+</td>
+</tr>
+</table>
+
 ---
 
-## Come installare
+## Come installare le app Windows
 
 1. Clicca il link **Scarica** dell'app: parte subito il download del file `Setup`.
 2. Se è un `.zip`, estrailo e avvia il file `.exe` contenuto.

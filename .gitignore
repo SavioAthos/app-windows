@@ -3,3 +3,8 @@
 *.msi
 *.zip
 !*/download/*.zip
+
+# Cartelle di compilazione dell'app macOS
+MacOS/**/build/
+MacOS/**/.build/
+.DS_Store
